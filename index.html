@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة عليم العقارية | Aleem Real Estate Company</title>
+    <!-- Google Fonts: Cairo & Tajawal for Arabic, Plus Jakarta Sans for English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Cairo', 'sans-serif'],
+                        sans: ['Tajawal', 'sans-serif'],
+                    },
+                    colors: {
+                        emeraldDeep: 'var(--emerald-deep)',
+                        emeraldMain: 'var(--emerald-main)',
+                        emeraldLight: 'var(--emerald-light)',
+                        goldLight: 'var(--gold-light)',
+                        goldMid: 'var(--gold-mid)',
+                        goldDark: 'var(--gold-dark)',
+                        creamCard: 'var(--cream-card)',
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* Default Theme: Emerald Gold Dark */
+        :root {
+            --emerald-deep: #042818;
+            --emerald-main: #084C2E;
+            --emerald-light: #0E6840;
+            --gold-light: #E8CB85;
+            --gold-mid: #D4AF37;
+            --gold-dark: #9B7122;
+            --cream-card: #FBF9F2;
+            --card-text: #0A2217;
+            --card-subtext: #274436;
+            --surface-soft: #F2EDE0;
+            --surface-alt: #EFE9D8;
+            --body-bg: radial-gradient(circle at top, #0B5D38 0%, #05331E 45%, #02180E 100%);
+            --body-text: #FFFFFF;
+            --glass-bg: rgba(6, 46, 28, 0.72);
+        }
+
+        /* Theme 2: Architectural Light Luxury */
+        [data-theme="arch-light"] {
+            --emerald-deep: #063822;
+            --emerald-main: #084C2E;
+            --emerald-light: #126A43;
+            --gold-light: #DFBD69;
+            --gold-mid: #B8924A;
+            --gold-dark: #85611B;
+            --cream-card: #FFFFFF;
+            --card-text: #0A2217;
+            --card-subtext: #2D4A3C;
+            --surface-soft: #F6F3EC;
+            --surface-alt: #EFEADF;
+            --body-bg: linear-gradient(180deg, #F6F3EC 0%, #E9E2D2 100%);
+            --body-text: #082417;
+            --glass-bg: rgba(255, 255, 255, 0.85);
+        }
+
+        /* Theme 3: Royal Sand */
+        [data-theme="royal-sand"] {
+            --emerald-deep: #052919;
+            --emerald-main: #0B4D30;
+            --emerald-light: #146B44;
+            --gold-light: #EBD08A;
+            --gold-mid: #C49A45;
+            --gold-dark: #8A641C;
+            --cream-card: #FFFDF7;
+            --card-text: #10251B;
+            --card-subtext: #344E42;
+            --surface-soft: #F7F1E3;
+            --surface-alt: #EFE6D2;
+            --body-bg: linear-gradient(180deg, #0B4D30 0%, #052919 65%, #03190F 100%);
+            --body-text: #FFFFFF;
+            --glass-bg: rgba(7, 52, 32, 0.75);
+        }
+
+        /* Theme 4: Obsidian Gold */
+        [data-theme="obsidian-gold"] {
+            --emerald-deep: #071A12;
+            --emerald-main: #0D3524;
+            --emerald-light: #155237;
+            --gold-light: #F3D78E;
+            --gold-mid: #D4AF37;
+            --gold-dark: #8E6518;
+            --cream-card: #FAF7F0;
+            --card-text: #091C13;
+            --card-subtext: #284236;
+            --surface-soft: #EFEAE0;
+            --surface-alt: #E7E0D2;
+            --body-bg: linear-gradient(180deg, #0C261B 0%, #06130D 60%, #030A07 100%);
+            --body-text: #FFFFFF;
+            --glass-bg: rgba(12, 38, 27, 0.78);
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: var(--body-bg);
+            color: var(--body-text);
+            min-height: 100vh;
+            padding-bottom: 92px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        html[lang="en"] body {
+            font-family: 'Plus Jakarta Sans', 'Tajawal', sans-serif;
+        }
+
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        html[lang="en"] h1,
+        html[lang="en"] h2,
+        html[lang="en"] h3,
+        html[lang="en"] h4,
+        html[lang="en"] .font-heading {
+            font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+        }
+
+        .gold-metallic-btn {
+            background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-mid) 52%, var(--gold-dark) 100%);
+            color: #082417;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.65);
+            border: 1px solid rgba(255, 235, 180, 0.55);
+        }
+        .gold-metallic-btn:hover {
+            filter: brightness(1.06);
+        }
+
+        .emerald-gradient-btn {
+            background: linear-gradient(180deg, var(--emerald-light) 0%, var(--emerald-main) 60%, var(--emerald-deep) 100%);
+            border: 1px solid rgba(216, 182, 106, 0.45);
+            box-shadow: 0 5px 14px rgba(0, 0, 0, 0.28);
+        }
+        .emerald-gradient-btn:hover {
+            filter: brightness(1.08);
+        }
+
+        .service-card-box {
+            background: linear-gradient(165deg, rgba(14, 104, 64, 0.85) 0%, rgba(4, 40, 24, 0.96) 100%);
+            border: 1.5px solid rgba(218, 184, 108, 0.55);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24), inset 0 1px 0 rgba(255, 240, 195, 0.2);
+            transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+        }
+        .service-card-box:hover {
+            transform: translateY(-3px);
+            border-color: var(--gold-light);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        .plot-card-luxury {
+            background: var(--cream-card);
+            color: var(--card-text);
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+        .plot-card-luxury:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 16px 32px rgba(0, 0, 0, 0.28);
+        }
+
+        .skyline-backdrop {
+            pointer-events: none;
+            position: fixed;
+            inset-x: 0;
+            bottom: 64px;
+            height: 150px;
+            opacity: 0.14;
+            z-index: 0;
+        }
+
+        .plot-svg-cell {
+            cursor: pointer;
+            transition: filter 0.2s ease;
+        }
+        .plot-svg-cell:hover {
+            filter: brightness(1.18);
+        }
+
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: translateY(10px) scale(0.98); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .modal-anim {
+            animation: modalFadeIn 0.2s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-goldMid selection:text-emeraldDeep">
+
+    <!-- Architectural Skyline Backdrop -->
+    <svg class="skyline-backdrop" viewBox="0 0 1200 160" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M0 160V95H35V75H70V110H105V55H145V85H180V120H220V65H265V100H310V45H360V90H400V115H445V60H495V95H540V40H595V88H640V110H685V58H735V92H780V48H835V96H880V118H925V62H975V98H1020V52H1075V94H1120V112H1160V72H1200V160H0Z" fill="#DFC178"/>
+    </svg>
+
+    <!-- ==================== 1. HEADER & TOP NAVIGATION ==================== -->
+    <header class="sticky top-0 z-30 bg-gradient-to-b from-[#FFFFFF] via-[#FBF9F2] to-[#EFE8D6] text-emeraldDeep border-b-2 border-goldMid/75 shadow-lg backdrop-blur-md">
+        <div class="max-w-5xl mx-auto px-3.5 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+            <!-- Geometric "عليم" SVG Logo -->
+            <a href="#top-section" class="flex flex-col items-start group shrink-0">
+                <svg viewBox="0 0 230 94" class="h-10 sm:h-12 w-auto transition-transform duration-200 group-hover:scale-[1.03]" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="شعار عليم">
+                    <path d="M22 70 L30 60 H44 V50 C44 40 53 33 64 33 C74 33 82 40 82 49 V60 H92 V33 H107 V60 H117 V12 L132 8 V60 H145 C152 46 165 34 185 30 L188 36 C173 41 164 49 161 58 L185 60 L176 70 H22 Z" fill="#084C2E"/>
+                    <circle cx="63" cy="49" r="6.5" fill="#FBF9F2"/>
+                    <path d="M105 76 L98 89 H105 L112 76 H105 Z" fill="#084C2E"/>
+                    <path d="M117 76 L110 89 H117 L124 76 H117 Z" fill="#084C2E"/>
+                </svg>
+                <div class="-mt-0.5 leading-tight">
+                    <div id="headerBrandAr" class="font-heading font-black text-[13px] sm:text-sm text-[#063A22]">شركة عليم العقارية</div>
+                    <div id="headerBrandEn" dir="ltr" class="text-[10px] sm:text-[11px] font-bold text-[#1B4332] tracking-tight">Aleem Real Estate Company</div>
+                </div>
+            </a>
+
+            <!-- Action Controls: Language Switcher, Admin Panel Button, Drawer Button -->
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <button id="langToggleBtn" onclick="toggleLanguage()" aria-label="Switch Language" class="px-3 sm:px-3.5 py-2 rounded-xl gold-metallic-btn font-heading font-black text-xs sm:text-sm flex items-center gap-1.5 transition active:scale-95">
+                    <i class="fa-solid fa-globe text-xs"></i>
+                    <span id="langToggleLabel">EN</span>
+                </button>
+
+                <button onclick="openAdminPanel('ads')" class="emerald-gradient-btn text-white px-3 sm:px-4 py-2 rounded-xl font-heading font-extrabold text-xs sm:text-sm flex items-center gap-1.5 sm:gap-2 transition active:scale-95">
+                    <i class="fa-solid fa-gauge-high text-goldLight"></i>
+                    <span data-i18n="adminBtn">لوحة التحكم</span>
+                </button>
+
+                <button onclick="toggleSideDrawer()" aria-label="Menu" class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-b from-[#0A5C38] to-[#042C1A] text-goldLight border border-goldMid/60 shadow-md flex items-center justify-center transition active:scale-95">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Side Navigation Drawer -->
+    <div id="sideDrawer" class="fixed inset-0 z-50 hidden">
+        <div onclick="toggleSideDrawer()" class="absolute inset-0 bg-black/65 backdrop-blur-xs"></div>
+        <aside id="sideDrawerPanel" class="relative w-72 max-w-[82vw] h-full bg-gradient-to-b from-[#084C2E] to-[#031F12] border-l border-goldMid/50 p-5 flex flex-col justify-between shadow-2xl modal-anim z-10">
+            <div class="space-y-5">
+                <div class="flex items-center justify-between border-b border-goldMid/30 pb-3.5">
+                    <div>
+                        <p id="drawerCompanyAr" class="font-heading font-black text-base text-white">شركة عليم العقارية</p>
+                        <p id="drawerCompanyEn" dir="ltr" class="text-xs text-goldLight font-semibold">Aleem Real Estate Company</p>
+                    </div>
+                    <button onclick="toggleSideDrawer()" class="w-8 h-8 rounded-lg bg-white/10 text-white flex items-center justify-center">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <nav class="space-y-1.5 text-sm font-bold">
+                    <a href="#top-section" onclick="toggleSideDrawer()" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-goldMid/20 text-goldLight border border-goldMid/40">
+                        <i class="fa-solid fa-house w-4 text-center"></i>
+                        <span data-i18n="navHome">الرئيسية</span>
+                    </a>
+                    <a href="#explorer-section" onclick="toggleSideDrawer()" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-white/10 text-white transition">
+                        <i class="fa-solid fa-map-location-dot w-4 text-center text-goldLight"></i>
+                        <span data-i18n="navProjects">المشاريع والأراضي</span>
+                    </a>
+                    <button onclick="toggleSideDrawer(); openInspectionModal('');" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-white/10 text-white transition text-start">
+                        <i class="fa-solid fa-calendar-check w-4 text-center text-goldLight"></i>
+                        <span data-i18n="requestInspectionBtn">طلب معاينة</span>
+                    </button>
+                    <a href="#services-section" onclick="toggleSideDrawer()" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-white/10 text-white transition">
+                        <i class="fa-solid fa-briefcase w-4 text-center text-goldLight"></i>
+                        <span data-i18n="navServices">خدماتنا العقارية</span>
+                    </a>
+                    <button onclick="toggleSideDrawer(); openAdminPanel('ads');" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-white/10 text-goldLight transition text-start">
+                        <i class="fa-solid fa-sliders w-4 text-center"></i>
+                        <span data-i18n="navManage">لوحة التحكم والإحصائيات</span>
+                    </button>
+                    <button onclick="toggleSideDrawer(); toggleLanguage();" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl hover:bg-white/10 text-white transition text-start">
+                        <i class="fa-solid fa-globe w-4 text-center text-goldLight"></i>
+                        <span data-i18n="switchLangFull">Switch to English</span>
+                    </button>
+                </nav>
+            </div>
+
+            <div class="border-t border-goldMid/30 pt-4 space-y-2.5">
+                <a id="drawerWaLink" href="https://wa.me/966554265116" target="_blank" class="w-full py-2.5 px-3 rounded-xl bg-[#25D366] text-white font-bold text-xs flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span><span data-i18n="directWaLabel">واتساب مباشر</span>: <span class="drawer-phone-text" dir="ltr">0554265116</span></span>
+                </a>
+                <a id="drawerCallLink" href="tel:0554265116" class="w-full py-2.5 px-3 rounded-xl gold-metallic-btn font-extrabold text-xs flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-phone"></i>
+                    <span><span data-i18n="directCallLabel">اتصال</span>: <span class="drawer-phone-text" dir="ltr">0554265116</span></span>
+                </a>
+            </div>
+        </aside>
+    </div>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main id="top-section" class="relative z-10 max-w-5xl mx-auto px-3 sm:px-6 pt-4 space-y-5">
+
+        <!-- ==================== HERO SHOWCASE CAROUSEL ==================== -->
+        <section class="relative rounded-3xl overflow-hidden border border-goldMid/65 shadow-2xl bg-[#052B1A]">
+            <div class="relative h-[345px] sm:h-[405px] w-full overflow-hidden">
+                <img id="heroSlideImg" src="" alt="عرض عقاري لشركة عليم العقارية" class="w-full h-full object-cover transition-all duration-500">
+                <div id="heroOverlayGrad" class="absolute inset-0 bg-gradient-to-l from-[#042919]/95 via-[#053621]/78 to-black/25"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#031F12]/95 via-transparent to-black/20"></div>
+
+                <div class="relative z-10 h-full p-4 sm:p-7 flex flex-col justify-between">
+                    <div class="max-w-[90%] sm:max-w-[74%] space-y-2 pt-1">
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span id="heroAdBadge" class="inline-block px-3 py-0.5 rounded-full gold-metallic-btn font-heading font-black text-[11px] sm:text-xs">
+                                فرص عقارية حصرية
+                            </span>
+                            <span id="heroSlideCounter" class="px-2.5 py-0.5 rounded-full bg-black/45 border border-goldMid/40 text-goldLight font-heading font-bold text-[11px]">
+                                1 / 3
+                            </span>
+                        </div>
+                        <h1 id="heroHeadline" class="font-heading font-black text-xl sm:text-3xl text-white leading-snug drop-shadow">
+                            استثمر بذكاء .. مع شركة عليم العقارية
+                        </h1>
+                        <p id="heroSubheadline" class="text-xs sm:text-sm font-bold text-[#E9F5EE] drop-shadow">
+                            أراضي .. مخططات .. فرص استثمارية واعدة
+                        </p>
+
+                        <!-- Direct Contact & Inspection Action Buttons -->
+                        <div class="pt-2.5 flex flex-wrap items-center gap-2.5">
+                            <a id="heroContactPill" href="https://wa.me/966554265116" target="_blank" class="inline-flex flex-col items-center justify-center px-5 sm:px-6 py-2 rounded-2xl gold-metallic-btn transition transform active:scale-95">
+                                <div class="flex items-center gap-2 font-heading font-black text-lg sm:text-xl leading-none" dir="ltr">
+                                    <i class="fa-solid fa-phone-volume text-sm"></i>
+                                    <i class="fa-brands fa-whatsapp text-base"></i>
+                                    <span id="heroPhoneNumber">0554265116</span>
+                                </div>
+                                <span data-i18n="heroPillSub" class="text-[10px] sm:text-[11px] font-extrabold text-[#0A291B] mt-1">
+                                    اتصال مباشر • واتساب برسالة جاهزة
+                                </span>
+                            </a>
+
+                            <button type="button" onclick="openInspectionModal('')" class="inline-flex items-center gap-2 px-4 py-3 rounded-2xl emerald-gradient-btn text-white border border-goldMid/60 font-heading font-extrabold text-xs sm:text-sm shadow-lg transition active:scale-95">
+                                <i class="fa-solid fa-calendar-check text-goldLight text-base"></i>
+                                <span data-i18n="requestInspectionBtn">طلب معاينة</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="heroDotsContainer" class="flex items-center justify-center gap-2 pb-1"></div>
+                </div>
+
+                <button onclick="prevHeroSlide()" aria-label="Previous" class="absolute right-2.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-black/45 hover:bg-black/70 border border-goldMid/50 text-goldLight flex items-center justify-center transition">
+                    <i class="fa-solid fa-chevron-right text-sm"></i>
+                </button>
+                <button onclick="nextHeroSlide()" aria-label="Next" class="absolute left-2.5 top-1/2 -translate-y-1/2 z-20 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-black/45 hover:bg-black/70 border border-goldMid/50 text-goldLight flex items-center justify-center transition">
+                    <i class="fa-solid fa-chevron-left text-sm"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== QUICK INFO BAR ==================== -->
+        <section id="statsBarSection" class="rounded-2xl bg-gradient-to-r from-[#042818] via-[#095534] to-[#042818] border border-goldMid/60 shadow-lg overflow-hidden">
+            <div id="statsBarGrid" class="grid grid-cols-2 sm:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x sm:divide-x-reverse divide-goldMid/35 text-center py-3 px-2">
+                <div class="px-2 py-1 space-y-0.5">
+                    <div class="flex items-center justify-center gap-1 text-[11px] sm:text-xs font-bold text-goldLight">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span data-i18n="statLocation">الموقع</span>
+                    </div>
+                    <p id="metaLocationVal" class="font-heading font-extrabold text-xs sm:text-sm text-white truncate">الرياض - حي العارض</p>
+                </div>
+
+                <div class="px-2 py-1 space-y-0.5">
+                    <div class="flex items-center justify-center gap-1 text-[11px] sm:text-xs font-bold text-goldLight">
+                        <i class="fa-solid fa-file-contract"></i>
+                        <span data-i18n="statLicense">رخصة الإعلان</span>
+                    </div>
+                    <p id="metaLicenseVal" class="font-heading font-extrabold text-xs sm:text-sm text-white font-mono">7200473315</p>
+                </div>
+
+                <div class="px-2 py-1 space-y-0.5">
+                    <div class="flex items-center justify-center gap-1 text-[11px] sm:text-xs font-bold text-goldLight">
+                        <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+                        <span data-i18n="statAreas">المساحات</span>
+                    </div>
+                    <p id="metaAreasVal" class="font-heading font-extrabold text-xs sm:text-sm text-white">300 - 1,200 م²</p>
+                </div>
+
+                <div class="px-2 py-1 space-y-0.5">
+                    <div class="flex items-center justify-center gap-1 text-[11px] sm:text-xs font-bold text-goldLight">
+                        <i class="fa-solid fa-coins"></i>
+                        <span data-i18n="statStartPrice">الأسعار تبدأ من</span>
+                    </div>
+                    <p id="metaStartPriceVal" class="font-heading font-extrabold text-xs sm:text-sm text-goldLight">1,250,000 ريال</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 2. INTERACTIVE LAND PLOT EXPLORER ==================== -->
+        <section id="explorer-section" class="space-y-3">
+            <!-- Live Filtered Market Snapshot Strip -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                <div class="rounded-2xl bg-[var(--glass-bg)] border border-goldMid/45 px-3.5 py-2.5 flex items-center justify-between shadow-md">
+                    <span data-i18n="snapMatchedCount" class="text-[11px] sm:text-xs font-bold text-goldLight">القطع المطابقة</span>
+                    <span id="snapMatchedVal" class="font-heading font-black text-sm sm:text-base text-white">4</span>
+                </div>
+                <div class="rounded-2xl bg-[var(--glass-bg)] border border-goldMid/45 px-3.5 py-2.5 flex items-center justify-between shadow-md">
+                    <span data-i18n="snapAvailCount" class="text-[11px] sm:text-xs font-bold text-emerald-300">متاحة حالياً</span>
+                    <span id="snapAvailVal" class="font-heading font-black text-sm sm:text-base text-emerald-300">3</span>
+                </div>
+                <div class="rounded-2xl bg-[var(--glass-bg)] border border-goldMid/45 px-3.5 py-2.5 flex items-center justify-between shadow-md">
+                    <span data-i18n="snapAvgMeter" class="text-[11px] sm:text-xs font-bold text-goldLight">متوسط سعر المتر</span>
+                    <span id="snapAvgMeterVal" class="font-heading font-black text-xs sm:text-sm text-white">2,525 ريال</span>
+                </div>
+                <div class="rounded-2xl bg-[var(--glass-bg)] border border-goldMid/45 px-3.5 py-2.5 flex items-center justify-between shadow-md">
+                    <span data-i18n="snapTotalVolume" class="text-[11px] sm:text-xs font-bold text-goldLight">إجمالي المعروض</span>
+                    <span id="snapTotalVolumeVal" class="font-heading font-black text-xs sm:text-sm text-goldLight">6.18M ريال</span>
+                </div>
+            </div>
+
+            <!-- Search Bar + Clear Filter -->
+            <div class="relative flex items-center gap-2">
+                <div class="relative flex-1">
+                    <input id="plotSearchInput" type="text" oninput="renderExplorer()" placeholder="ابحث برقم القطعة أو الموقع..." class="w-full rounded-2xl bg-[var(--cream-card)] text-[var(--card-text)] placeholder-[#5A6D63] font-bold text-sm py-3 px-4 border border-goldMid/60 shadow-md focus:outline-none focus:ring-2 focus:ring-goldLight">
+                    <i id="searchBarIcon" class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-[#084C2E] text-base"></i>
+                </div>
+                <button type="button" onclick="resetExplorerFilters()" title="Reset Filters" class="px-3.5 py-3 rounded-2xl bg-[var(--cream-card)] hover:brightness-95 text-[#084C2E] border border-goldMid/60 shadow-md font-heading font-extrabold text-xs flex items-center gap-1.5 shrink-0 transition active:scale-95">
+                    <i class="fa-solid fa-rotate-left"></i>
+                    <span data-i18n="resetFiltersBtn" class="hidden sm:inline">إعادة ضبط</span>
+                </button>
+            </div>
+
+            <!-- View Modes: Cards / Table / Interactive Map -->
+            <div class="grid grid-cols-3 gap-2.5">
+                <button onclick="setViewMode('cards')" id="modeBtn-cards" class="py-2.5 px-3 rounded-xl font-heading font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-95">
+                    <i class="fa-solid fa-border-all"></i>
+                    <span data-i18n="modeCards">بطاقات</span>
+                </button>
+                <button onclick="setViewMode('table')" id="modeBtn-table" class="py-2.5 px-3 rounded-xl font-heading font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-95">
+                    <i class="fa-solid fa-table-cells"></i>
+                    <span data-i18n="modeTable">جدول</span>
+                </button>
+                <button onclick="setViewMode('map')" id="modeBtn-map" class="py-2.5 px-3 rounded-xl font-heading font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-95">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span data-i18n="modeMap">مخطط تفاعلي</span>
+                </button>
+            </div>
+
+            <!-- Filters: Usage, Status, Sort -->
+            <div class="grid grid-cols-3 gap-2">
+                <select id="filterUsage" onchange="renderExplorer()" class="w-full rounded-xl bg-[var(--cream-card)] text-[var(--card-text)] font-bold text-[11px] sm:text-xs py-2.5 px-2.5 border border-goldMid/50 shadow-sm focus:outline-none"></select>
+                <select id="filterStatus" onchange="renderExplorer()" class="w-full rounded-xl bg-[var(--cream-card)] text-[var(--card-text)] font-bold text-[11px] sm:text-xs py-2.5 px-2.5 border border-goldMid/50 shadow-sm focus:outline-none"></select>
+                <select id="filterSort" onchange="renderExplorer()" class="w-full rounded-xl bg-[var(--cream-card)] text-[var(--card-text)] font-bold text-[11px] sm:text-xs py-2.5 px-2.5 border border-goldMid/50 shadow-sm focus:outline-none"></select>
+            </div>
+
+            <!-- Plots Render Container -->
+            <div id="plotsDisplayArea" class="pt-1 space-y-3.5"></div>
+        </section>
+
+        <!-- ==================== 3. INTEGRATED REAL ESTATE SERVICES ==================== -->
+        <section id="services-section" class="pt-3 space-y-4">
+            <div class="flex items-center justify-center gap-3">
+                <span class="h-[1px] flex-1 bg-gradient-to-l from-goldMid/80 to-transparent"></span>
+                <h2 id="servicesSectionHeading" data-i18n="servicesHeading" class="font-heading font-black text-lg sm:text-2xl text-goldMid drop-shadow">
+                    خدماتنا العقارية المتكاملة
+                </h2>
+                <span class="h-[1px] flex-1 bg-gradient-to-r from-goldMid/80 to-transparent"></span>
+            </div>
+
+            <div id="servicesGrid" class="grid grid-cols-2 sm:grid-cols-3 gap-3"></div>
+
+            <a id="servicesWaBar" href="https://wa.me/966554265116" target="_blank" class="w-full py-3.5 px-4 rounded-2xl gold-metallic-btn font-heading font-black text-sm sm:text-base flex items-center justify-center gap-2.5 transition active:scale-[0.99]">
+                <i class="fa-brands fa-whatsapp text-xl text-[#0A3D24]"></i>
+                <span><span data-i18n="requestServiceWa">اطلب الخدمة عبر واتساب</span> <span id="servicesBarPhone" dir="ltr">0554265116</span></span>
+            </a>
+        </section>
+
+    </main>
+
+    <!-- ==================== FIXED BOTTOM NAVIGATION BAR ==================== -->
+    <nav class="fixed bottom-0 inset-x-0 z-30 bg-gradient-to-t from-[#02190E] via-[#05331E] to-[#084C2E] border-t border-goldMid/55 shadow-2xl">
+        <div class="max-w-5xl mx-auto grid grid-cols-5 items-center h-16 px-1">
+            <button onclick="openInspectionModal('')" class="flex flex-col items-center justify-center gap-1 text-[#C8DFD4] hover:text-goldLight transition py-1">
+                <i class="fa-solid fa-calendar-check text-sm"></i>
+                <span data-i18n="bottomInspection" class="text-[11px] font-bold">معاينة</span>
+            </button>
+
+            <a id="navCallBtn" href="tel:0554265116" class="flex flex-col items-center justify-center gap-1 text-[#C8DFD4] hover:text-goldLight transition py-1">
+                <i class="fa-solid fa-phone text-sm"></i>
+                <span data-i18n="bottomContact" class="text-[11px] font-bold">اتصل بنا</span>
+            </a>
+
+            <a href="#services-section" class="flex flex-col items-center justify-center gap-1 text-[#C8DFD4] hover:text-goldLight transition py-1">
+                <i class="fa-solid fa-book-open text-sm"></i>
+                <span data-i18n="bottomServices" class="text-[11px] font-bold">الخدمات</span>
+            </a>
+
+            <a href="#explorer-section" class="flex flex-col items-center justify-center gap-1 text-[#C8DFD4] hover:text-goldLight transition py-1">
+                <i class="fa-solid fa-file-lines text-sm"></i>
+                <span data-i18n="bottomProjects" class="text-[11px] font-bold">المشاريع</span>
+            </a>
+
+            <a href="#top-section" class="flex flex-col items-center justify-center gap-1 text-goldLight font-extrabold py-1 relative">
+                <span class="w-8 h-1 rounded-full bg-goldLight absolute -top-0.5"></span>
+                <i class="fa-solid fa-house text-base"></i>
+                <span data-i18n="bottomHome" class="text-[11px] font-black">الرئيسية</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ==================== PLOT DETAILS + 5% RETT TAX CALCULATOR MODAL ==================== -->
+    <div id="plotModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4">
+        <div onclick="closePlotModal()" class="absolute inset-0 bg-black/75 backdrop-blur-xs"></div>
+        <div class="relative w-full max-w-lg rounded-3xl bg-[var(--cream-card)] text-[var(--card-text)] border-2 border-goldMid shadow-2xl overflow-hidden z-10 max-h-[92vh] overflow-y-auto modal-anim">
+            <div class="bg-gradient-to-r from-[#084C2E] to-[#042818] text-white px-5 py-4 flex items-center justify-between border-b border-goldMid/50">
+                <div>
+                    <span id="pmBlockLabel" class="text-[11px] font-bold text-goldLight block">الرياض - حي العارض</span>
+                    <h3 id="pmTitle" class="font-heading font-black text-lg sm:text-xl">قطعة رقم 287</h3>
+                </div>
+                <div class="flex items-center gap-1.5">
+                    <button type="button" onclick="copyActivePlotSummary()" title="Copy Summary" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-goldLight flex items-center justify-center">
+                        <i class="fa-solid fa-copy text-sm"></i>
+                    </button>
+                    <button onclick="closePlotModal()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="p-4 sm:p-5 space-y-4">
+                <div class="relative h-48 rounded-2xl overflow-hidden border border-goldMid/40 bg-[#052B1A]">
+                    <img id="pmImg" src="" alt="صورة القطعة" class="w-full h-full object-cover">
+                    <span id="pmStatusBadge" class="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-extrabold text-white bg-emerald-600 shadow">متاح</span>
+                    <button type="button" onclick="toggleModalKroki()" class="absolute bottom-3 left-3 px-3 py-1.5 rounded-xl bg-[#042818]/90 text-goldLight border border-goldMid/60 text-xs font-extrabold flex items-center gap-1.5">
+                        <i class="fa-solid fa-map"></i>
+                        <span data-i18n="showBlueprintBtn">عرض المخطط / الكروكي</span>
+                    </button>
+                </div>
+
+                <!-- Blueprint & SVG Kroki -->
+                <div id="pmKrokiBox" class="hidden rounded-2xl bg-[#042818] text-white p-3.5 border border-goldMid/60 space-y-2.5">
+                    <div class="flex items-center justify-between text-xs font-bold text-goldLight">
+                        <span data-i18n="krokiTitle">مخطط / كروكي القطعة</span>
+                        <span id="pmKrokiStreet">الواجهة: شمالية | عرض الشارع: 15 م</span>
+                    </div>
+                    <img id="pmBlueprintImg" src="" alt="مخطط القطعة" class="w-full h-36 object-cover rounded-xl border border-goldMid/40">
+                    <svg viewBox="0 0 360 110" class="w-full h-24 bg-[#073B23] rounded-xl border border-goldMid/30">
+                        <rect x="75" y="18" width="210" height="62" rx="6" fill="#C89F48" fill-opacity="0.25" stroke="#E8CB85" stroke-width="2.5"/>
+                        <text x="180" y="45" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="bold" id="pmSvgPlotCode">قطعة 287</text>
+                        <text x="180" y="65" text-anchor="middle" fill="#E8CB85" font-size="11" font-weight="bold" id="pmSvgPlotArea">450 م²</text>
+                        <rect x="30" y="86" width="300" height="16" rx="3" fill="#0E6840"/>
+                        <text x="180" y="98" text-anchor="middle" fill="#FFFFFF" font-size="10" font-weight="bold" id="pmSvgStreetText">شارع الخدمات الرئيسي</text>
+                    </svg>
+                </div>
+
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-center">
+                    <div class="rounded-2xl bg-[var(--surface-soft)] p-3 border border-goldMid/30">
+                        <span data-i18n="labelArea" class="text-[11px] font-bold text-[#496155] block">المساحة</span>
+                        <span id="pmArea" class="font-heading font-black text-sm sm:text-base text-[#0A2217]">450 م²</span>
+                    </div>
+                    <div class="rounded-2xl bg-[var(--surface-soft)] p-3 border border-goldMid/30">
+                        <span data-i18n="labelMeterPrice" class="text-[11px] font-bold text-[#496155] block">سعر المتر</span>
+                        <span id="pmMeterPrice" class="font-heading font-black text-sm sm:text-base text-[#084C2E]">2,200 ريال</span>
+                    </div>
+                    <div class="col-span-2 sm:col-span-1 rounded-2xl gold-metallic-btn p-3">
+                        <span data-i18n="labelTotal" class="text-[11px] font-extrabold text-[#0A291B] block">الإجمالي</span>
+                        <span id="pmTotalPrice" class="font-heading font-black text-sm sm:text-base text-[#0A291B]">990,000 ريال</span>
+                    </div>
+                </div>
+
+                <!-- 5% Real Estate Transaction Tax (RETT) Calculator -->
+                <div class="rounded-2xl bg-[var(--surface-alt)] border border-goldMid/45 p-3.5 space-y-1.5 text-xs sm:text-sm">
+                    <div class="font-heading font-extrabold text-[#084C2E] border-b border-goldMid/30 pb-1.5">
+                        <i class="fa-solid fa-calculator text-goldDark mx-1.5"></i><span data-i18n="calcTitle">حاسبة التكلفة وضريبة التصرفات العقارية (5%)</span>
+                    </div>
+                    <div class="flex justify-between font-bold text-[#354C41]">
+                        <span data-i18n="calcBaseLabel">قيمة الأرض الأساسية:</span>
+                        <span id="pmCalcBase">990,000 ريال</span>
+                    </div>
+                    <div class="flex justify-between font-bold text-amber-800">
+                        <span data-i18n="calcTaxLabel">ضريبة التصرفات العقارية (5%):</span>
+                        <span id="pmCalcTax">49,500 ريال</span>
+                    </div>
+                    <div class="flex justify-between font-heading font-black text-sm sm:text-base text-[#084C2E] pt-1.5 border-t border-goldMid/30">
+                        <span data-i18n="calcGrandLabel">الإجمالي التقديري شامل الضريبة:</span>
+                        <span id="pmCalcGrand">1,039,500 ريال</span>
+                    </div>
+                </div>
+
+                <!-- Booking Form & Inspection Trigger -->
+                <form onsubmit="submitPlotReservation(event)" class="space-y-3">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <input type="text" id="resNameInput" required placeholder="الاسم الكريم *" class="rounded-xl bg-white border border-goldMid/50 px-3.5 py-2.5 text-xs sm:text-sm font-bold text-[#0A2217] focus:outline-none focus:border-[#084C2E]">
+                        <input type="tel" id="resPhoneInput" required placeholder="رقم الجوال *" dir="ltr" class="rounded-xl bg-white border border-goldMid/50 px-3.5 py-2.5 text-xs sm:text-sm font-bold text-start text-[#0A2217] focus:outline-none focus:border-[#084C2E]">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                        <button type="submit" data-i18n="confirmBookingBtn" class="py-2.5 px-3 rounded-xl emerald-gradient-btn text-white font-heading font-extrabold text-xs">
+                            تأكيد طلب الحجز
+                        </button>
+                        <button type="button" onclick="openInspectionFromPlot()" data-i18n="requestInspectionBtn" class="py-2.5 px-3 rounded-xl gold-metallic-btn font-heading font-extrabold text-xs flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <span>طلب معاينة</span>
+                        </button>
+                        <a id="pmWaDirectBtn" href="#" target="_blank" class="py-2.5 px-3 rounded-xl bg-[#16A34A] hover:bg-[#15803D] text-white font-heading font-extrabold text-xs flex items-center justify-center gap-1.5 shadow">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span data-i18n="bookWaShortBtn">واتساب</span>
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== INSPECTION / VIEWING REQUEST MODAL (طلب معاينة) ==================== -->
+    <div id="inspectionModal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4">
+        <div onclick="closeInspectionModal()" class="absolute inset-0 bg-black/75 backdrop-blur-xs"></div>
+        <div class="relative w-full max-w-md rounded-3xl bg-[var(--cream-card)] text-[var(--card-text)] border-2 border-goldMid shadow-2xl overflow-hidden z-10 modal-anim">
+            <div class="bg-gradient-to-r from-[#084C2E] to-[#042818] text-white px-5 py-4 flex items-center justify-between border-b border-goldMid/50">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 rounded-xl gold-metallic-btn flex items-center justify-center text-base">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <div>
+                        <h3 data-i18n="inspModalTitle" class="font-heading font-black text-base sm:text-lg">طلب معاينة عقارية</h3>
+                        <p data-i18n="inspModalSub" class="text-[11px] text-goldLight font-semibold">حدد الموعد المناسب لزيارة الموقع مع مستشارنا العقاري</p>
+                    </div>
+                </div>
+                <button onclick="closeInspectionModal()" class="w-8 h-8 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <form onsubmit="submitInspectionRequest(event)" class="p-4 sm:p-5 space-y-3">
+                <div>
+                    <label data-i18n="inspNameLabel" class="block text-xs font-bold text-[#0A2217] mb-1">الاسم الكامل *</label>
+                    <input type="text" id="inspNameInput" required placeholder="أدخل اسمك الكريم" class="w-full rounded-xl bg-white border border-goldMid/55 px-3.5 py-2.5 text-xs sm:text-sm font-bold text-[#0A2217] focus:outline-none">
+                </div>
+                <div>
+                    <label data-i18n="inspPhoneLabel" class="block text-xs font-bold text-[#0A2217] mb-1">رقم الجوال *</label>
+                    <input type="tel" id="inspPhoneInput" required placeholder="05XXXXXXXX" dir="ltr" class="w-full rounded-xl bg-white border border-goldMid/55 px-3.5 py-2.5 text-xs sm:text-sm font-bold text-start text-[#0A2217] focus:outline-none">
+                </div>
+                <div>
+                    <label data-i18n="inspPlotLabel" class="block text-xs font-bold text-[#0A2217] mb-1">القطعة أو المشروع المطلوب</label>
+                    <select id="inspPlotSelect" class="w-full rounded-xl bg-white border border-goldMid/55 px-3.5 py-2.5 text-xs sm:text-sm font-bold text-[#0A2217] focus:outline-none"></select>
+                </div>
+                <div class="grid grid-cols-2 gap-2.5">
+                    <div>
+                        <label data-i18n="inspDateLabel" class="block text-xs font-bold text-[#0A2217] mb-1">تاريخ المعاينة *</label>
+                        <input type="date" id="inspDateInput" required class="w-full rounded-xl bg-white border border-goldMid/55 px-3 py-2 text-xs sm:text-sm font-bold text-[#0A2217] focus:outline-none">
+                    </div>
+                    <div>
+                        <label data-i18n="inspTimeLabel" class="block text-xs font-bold text-[#0A2217] mb-1">الفترة المفضلة</label>
+                        <select id="inspTimeInput" class="w-full rounded-xl bg-white border border-goldMid/55 px-3 py-2 text-xs sm:text-sm font-bold text-[#0A2217] focus:outline-none">
+                            <option value="صباحاً (9 ص - 12 م)">صباحاً / Morning</option>
+                            <option value="عصراً (4 م - 6 م)">عصراً / Afternoon</option>
+                            <option value="مساءً (7 م - 10 م)">مساءً / Evening</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label data-i18n="inspNotesLabel" class="block text-xs font-bold text-[#0A2217] mb-1">ملاحظات إضافية (اختياري)</label>
+                    <input type="text" id="inspNotesInput" placeholder="أي استفسار إضافي..." class="w-full rounded-xl bg-white border border-goldMid/55 px-3.5 py-2 text-xs font-bold text-[#0A2217] focus:outline-none">
+                </div>
+
+                <button type="submit" data-i18n="inspSubmitBtn" class="w-full py-3 rounded-xl gold-metallic-btn font-heading font-black text-xs sm:text-sm transition active:scale-[0.99]">
+                    إرسال طلب المعاينة
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== 4. ADMIN CONTROL PANEL WITH 6-KPI ANALYTICS HEADER ==================== -->
+    <div id="adminModal" class="fixed inset-0 z-50 hidden bg-[#031B10]/96 backdrop-blur-md overflow-y-auto text-white">
+        <div class="max-w-5xl mx-auto px-3.5 sm:px-6 py-5 pb-20 space-y-5">
+
+            <!-- Admin Top Bar -->
+            <div class="rounded-2xl bg-gradient-to-r from-[#084C2E] to-[#042818] border border-goldMid/65 p-4 flex flex-wrap items-center justify-between gap-3 shadow-xl">
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-xl gold-metallic-btn flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div>
+                        <h2 data-i18n="adminPanelTitle" class="font-heading font-black text-base sm:text-xl text-white">لوحة تحكم شركة عليم العقارية</h2>
+                        <p data-i18n="adminPanelSub" class="text-[11px] sm:text-xs text-goldLight font-semibold">إحصائيات الأداء المباشرة وإدارة الإعلانات والمشاريع والطلبات</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2">
+                    <button onclick="resetAllToDefault()" data-i18n="adminResetBtn" class="px-3 py-2 rounded-xl bg-red-900/60 hover:bg-red-800 text-red-100 border border-red-400/30 text-xs font-bold transition">
+                        استعادة الافتراضي
+                    </button>
+                    <button onclick="closeAdminPanel()" class="px-4 py-2 rounded-xl gold-metallic-btn font-heading font-extrabold text-xs sm:text-sm flex items-center gap-1.5">
+                        <i class="fa-solid fa-check"></i>
+                        <span data-i18n="adminSaveCloseBtn">حفظ والعودة</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- ==================== 6-KPI ANALYTICS & METRICS HEADER ==================== -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 sm:gap-3">
+                <div class="rounded-2xl bg-gradient-to-b from-[#0A5735] to-[#042818] border border-goldMid/65 p-3.5 shadow-lg flex flex-col justify-between">
+                    <div class="flex items-center justify-between text-goldLight">
+                        <span data-i18n="kpiProjects" class="text-[11px] sm:text-xs font-extrabold">عدد المشاريع</span>
+                        <i class="fa-solid fa-city text-sm"></i>
+                    </div>
+                    <div class="mt-2 flex items-baseline justify-between">
+                        <span id="kpiProjectsVal" class="font-heading font-black text-2xl sm:text-3xl text-white">4</span>
+                        <button onclick="switchAdminTab('texts')" class="text-[10px] text-goldLight underline font-bold" data-i18n="kpiEditShort">تعديل</button>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl bg-gradient-to-b from-[#0A5735] to-[#042818] border border-goldMid/65 p-3.5 shadow-lg flex flex-col justify-between">
+                    <div class="flex items-center justify-between text-goldLight">
+                        <span data-i18n="kpiTotalUnits" class="text-[11px] sm:text-xs font-extrabold">إجمالي الوحدات</span>
+                        <i class="fa-solid fa-layer-group text-sm"></i>
+                    </div>
+                    <div class="mt-2 flex items-baseline justify-between">
+                        <span id="kpiTotalUnitsVal" class="font-heading font-black text-2xl sm:text-3xl text-white">4</span>
+                        <span id="kpiTotalUnitsTag" class="text-[10px] text-[#B7DEC9] font-bold">وحدة</span>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl bg-gradient-to-b from-[#0E6B42] to-[#042818] border border-emerald-400/60 p-3.5 shadow-lg flex flex-col justify-between">
+                    <div class="flex items-center justify-between text-emerald-300">
+                        <span data-i18n="kpiAvailable" class="text-[11px] sm:text-xs font-extrabold">المتاحة</span>
+                        <i class="fa-solid fa-circle-check text-sm"></i>
+                    </div>
+                    <div class="mt-2 flex items-baseline justify-between">
+                        <span id="kpiAvailableVal" class="font-heading font-black text-2xl sm:text-3xl text-emerald-300">3</span>
+                        <span data-i18n="kpiReadyTag" class="text-[10px] text-emerald-200 font-bold">جاهزة للبيع</span>
+                    </div>
+                </div>
+
+                <div onclick="switchAdminTab('services')" class="cursor-pointer rounded-2xl bg-gradient-to-b from-[#0A5735] to-[#042818] border border-goldMid/65 hover:border-goldLight p-3.5 shadow-lg flex flex-col justify-between transition">
+                    <div class="flex items-center justify-between text-goldLight">
+                        <span data-i18n="kpiBookings" class="text-[11px] sm:text-xs font-extrabold">طلبات الحجز</span>
+                        <i class="fa-solid fa-file-signature text-sm"></i>
+                    </div>
+                    <div class="mt-2 flex items-baseline justify-between">
+                        <span id="kpiBookingsVal" class="font-heading font-black text-2xl sm:text-3xl text-goldLight">0</span>
+                        <span data-i18n="kpiViewTag" class="text-[10px] text-goldLight/80 underline font-bold">عرض</span>
+                    </div>
+                </div>
+
+                <div onclick="switchAdminTab('services')" class="cursor-pointer rounded-2xl bg-gradient-to-b from-[#0A5735] to-[#042818] border border-goldMid/65 hover:border-goldLight p-3.5 shadow-lg flex flex-col justify-between transition">
+                    <div class="flex items-center justify-between text-goldLight">
+                        <span data-i18n="kpiInspections" class="text-[11px] sm:text-xs font-extrabold">طلبات المعاينة</span>
+                        <i class="fa-solid fa-calendar-check text-sm"></i>
+                    </div>
+                    <div class="mt-2 flex items-baseline justify-between">
+                        <span id="kpiInspectionsVal" class="font-heading font-black text-2xl sm:text-3xl text-goldLight">0</span>
+                        <span data-i18n="kpiViewTag" class="text-[10px] text-goldLight/80 underline font-bold">عرض</span>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl bg-gradient-to-b from-[#0A5735] to-[#042818] border border-goldMid/65 p-3.5 shadow-lg flex flex-col justify-between">
+                    <div class="flex items-center justify-between text-goldLight">
+                        <span data-i18n="kpiVisitors24h" class="text-[11px] sm:text-xs font-extrabold">عدد الزوار آخر 24 ساعة</span>
+                        <i class="fa-solid fa-users-viewfinder text-sm"></i>
+                    </div>
+                    <div class="mt-2 flex items-baseline justify-between">
+                        <span id="kpiVisitorsVal" class="font-heading font-black text-2xl sm:text-3xl text-white">148</span>
+                        <span class="inline-flex items-center gap-1 text-[10px] text-emerald-300 font-bold">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                            <span>24h</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Control Panel Navigation Tabs -->
+            <div class="flex items-center gap-2 overflow-x-auto pb-1">
+                <button onclick="switchAdminTab('ads')" id="admBtn-ads" data-i18n="tabAds" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-heading font-extrabold whitespace-nowrap transition">
+                    1. الإعلانات والصور
+                </button>
+                <button onclick="switchAdminTab('plots')" id="admBtn-plots" data-i18n="tabPlots" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-heading font-extrabold whitespace-nowrap transition">
+                    2. الأراضي والمخططات
+                </button>
+                <button onclick="switchAdminTab('texts')" id="admBtn-texts" data-i18n="tabTexts" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-heading font-extrabold whitespace-nowrap transition">
+                    3. النصوص والمشاريع والإحصائيات
+                </button>
+                <button onclick="switchAdminTab('services')" id="admBtn-services" data-i18n="tabServices" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-heading font-extrabold whitespace-nowrap transition">
+                    4. الطلبات والخدمات
+                </button>
+                <button onclick="switchAdminTab('design')" id="admBtn-design" data-i18n="tabDesign" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-heading font-extrabold whitespace-nowrap transition">
+                    5. المظهر والألوان
+                </button>
+            </div>
+
+            <!-- ---------------- TAB 1: FEATURED HERO ADS & IMAGES ---------------- -->
+            <div id="admSec-ads" class="adm-pane space-y-4">
+                <form onsubmit="saveAdForm(event)" class="rounded-3xl bg-[#073B23]/90 border border-goldMid/50 p-4 sm:p-6 space-y-4 shadow-xl">
+                    <div class="flex items-center justify-between border-b border-goldMid/25 pb-3">
+                        <h3 id="adFormHeading" class="font-heading font-black text-base sm:text-lg text-goldLight">إضافة إعلان أو شريحة عرض رئيسية بالصور</h3>
+                        <button type="button" id="cancelAdEdit" onclick="resetAdForm()" class="hidden text-xs font-bold text-red-300 underline">إلغاء التعديل</button>
+                    </div>
+
+                    <input type="hidden" id="afId">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">عنوان الإعلان (عربي) *</label>
+                            <input type="text" id="afTitle" required placeholder="مثال: استثمر بذكاء .. مع شركة عليم العقارية" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">Ad Title (English)</label>
+                            <input type="text" id="afTitleEn" dir="ltr" placeholder="e.g. Invest Smartly .. With Aleem Real Estate" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">شارة الإعلان (عربي)</label>
+                            <input type="text" id="afBadge" placeholder="عرض حصري / طرح جديد" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">Badge (English)</label>
+                            <input type="text" id="afBadgeEn" dir="ltr" placeholder="Exclusive Offer / New Launch" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">الوصف الفرعي (عربي) *</label>
+                            <input type="text" id="afDesc" required placeholder="أراضي .. مخططات .. فرص استثمارية واعدة" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">Subtitle (English)</label>
+                            <input type="text" id="afDescEn" dir="ltr" placeholder="Land Plots .. Masterplans .. Promising Investments" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl bg-[#042818] border border-dashed border-goldMid/60 p-3.5 space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="text-xs font-bold text-white">صورة الإعلان / Ad Image</span>
+                            <label class="cursor-pointer px-3.5 py-1.5 rounded-xl gold-metallic-btn text-xs font-extrabold flex items-center gap-1.5">
+                                <i class="fa-solid fa-upload"></i>
+                                <span>رفع صورة من الجهاز / Upload</span>
+                                <input type="file" accept="image/*" onchange="onImageFileCompressed(event, 'afImgUrl', 'afPreviewWrap', 'afPreviewImg')" class="hidden">
+                            </label>
+                        </div>
+                        <input type="url" id="afImgUrl" oninput="syncPreviewBox('afImgUrl', 'afPreviewWrap', 'afPreviewImg')" placeholder="رابط الصورة المباشر (https://...)" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3 py-2 text-xs font-semibold">
+                        <div id="afPreviewWrap" class="hidden">
+                            <img id="afPreviewImg" src="" alt="معاينة الإعلان" class="h-24 w-44 object-cover rounded-xl border border-goldMid/50">
+                        </div>
+                    </div>
+
+                    <div class="flex justify-end">
+                        <button type="submit" class="px-6 py-2.5 rounded-xl gold-metallic-btn font-heading font-extrabold text-xs sm:text-sm">
+                            حفظ ونشر في الواجهة / Save Ad
+                        </button>
+                    </div>
+                </form>
+
+                <div class="rounded-3xl bg-[#073B23]/90 border border-goldMid/50 p-4 sm:p-5 space-y-3">
+                    <h3 class="font-heading font-black text-base text-goldLight">شرائح الإعلانات في الواجهة الرئيسية (<span id="admAdsCount">0</span>)</h3>
+                    <div id="admAdsList" class="space-y-2.5"></div>
+                </div>
+            </div>
+
+            <!-- ---------------- TAB 2: PLOTS & BLUEPRINTS ---------------- -->
+            <div id="admSec-plots" class="adm-pane hidden space-y-4">
+                <form onsubmit="savePlotForm(event)" class="rounded-3xl bg-[#073B23]/90 border border-goldMid/50 p-4 sm:p-6 space-y-4 shadow-xl">
+                    <div class="flex items-center justify-between border-b border-goldMid/25 pb-3">
+                        <h3 id="plotFormHeading" class="font-heading font-black text-base sm:text-lg text-goldLight">إضافة أو تعديل قطعة أرض ومخططها</h3>
+                        <button type="button" id="cancelPlotEdit" onclick="resetPlotForm()" class="hidden text-xs font-bold text-red-300 underline">إلغاء التعديل</button>
+                    </div>
+
+                    <input type="hidden" id="pfId">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">اسم القطعة (عربي) *</label>
+                            <input type="text" id="pfTitle" required placeholder="قطعة رقم 287" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">Plot Title (English)</label>
+                            <input type="text" id="pfTitleEn" dir="ltr" placeholder="Plot No. 287" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">الموقع (عربي) *</label>
+                            <input type="text" id="pfBlock" required placeholder="الرياض - حي العارض" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">Location (English)</label>
+                            <input type="text" id="pfBlockEn" dir="ltr" placeholder="Riyadh - Al Arid" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">نوع الاستخدام / Usage</label>
+                            <select id="pfUsage" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                                <option value="سكني">سكني / Residential</option>
+                                <option value="تجاري">تجاري / Commercial</option>
+                                <option value="استثماري">استثماري / Investment</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">المساحة (م² / sqm) *</label>
+                            <input type="number" id="pfArea" required min="10" oninput="autoCalcPlotPrice('area')" placeholder="450" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">سعر المتر / Price per sqm</label>
+                            <input type="number" id="pfMeterPrice" min="1" oninput="autoCalcPlotPrice('meter')" placeholder="2200" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">السعر الإجمالي / Total Price *</label>
+                            <input type="number" id="pfPrice" required min="1000" oninput="autoCalcPlotPrice('total')" placeholder="990000" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">الحالة / Status</label>
+                            <select id="pfStatus" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                                <option value="available">متاح / Available</option>
+                                <option value="reserved">محجوز / Reserved</option>
+                                <option value="sold">مباع / Sold</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">الواجهة (عربي) *</label>
+                            <input type="text" id="pfFacing" required placeholder="شمالية" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">Direction / Facing (EN)</label>
+                            <input type="text" id="pfFacingEn" dir="ltr" placeholder="Northern" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">عرض الشارع / Street Width *</label>
+                            <input type="text" id="pfStreet" required placeholder="15 م" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">إحداثي X على المخطط (30-420)</label>
+                            <input type="number" id="pfMapX" min="20" max="450" placeholder="40" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">إحداثي Y على المخطط (25-200)</label>
+                            <input type="number" id="pfMapY" min="20" max="220" placeholder="35" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="rounded-2xl bg-[#042818] border border-dashed border-goldMid/60 p-3 space-y-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-xs font-bold text-white">صورة القطعة / Photo</span>
+                                <label class="cursor-pointer px-3 py-1 rounded-xl gold-metallic-btn text-xs font-extrabold">
+                                    <span>رفع / Upload</span>
+                                    <input type="file" accept="image/*" onchange="onImageFileCompressed(event, 'pfImgUrl', 'pfPreviewWrap', 'pfPreviewImg')" class="hidden">
+                                </label>
+                            </div>
+                            <input type="url" id="pfImgUrl" oninput="syncPreviewBox('pfImgUrl', 'pfPreviewWrap', 'pfPreviewImg')" placeholder="رابط صورة القطعة (https://...)" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3 py-1.5 text-xs font-semibold">
+                            <div id="pfPreviewWrap" class="hidden">
+                                <img id="pfPreviewImg" src="" alt="معاينة القطعة" class="h-20 w-32 object-cover rounded-xl border border-goldMid/40">
+                            </div>
+                        </div>
+
+                        <div class="rounded-2xl bg-[#042818] border border-dashed border-goldMid/60 p-3 space-y-2">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-xs font-bold text-white">المخطط / Blueprint</span>
+                                <label class="cursor-pointer px-3 py-1 rounded-xl bg-[#0E6840] text-white border border-goldMid/40 text-xs font-extrabold">
+                                    <span>رفع / Upload</span>
+                                    <input type="file" accept="image/*" onchange="onImageFileCompressed(event, 'pfBlueprintUrl', 'pfBpPreviewWrap', 'pfBpPreviewImg')" class="hidden">
+                                </label>
+                            </div>
+                            <input type="url" id="pfBlueprintUrl" oninput="syncPreviewBox('pfBlueprintUrl', 'pfBpPreviewWrap', 'pfBpPreviewImg')" placeholder="رابط صورة المخطط (اختياري)" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3 py-1.5 text-xs font-semibold">
+                            <div id="pfBpPreviewWrap" class="hidden">
+                                <img id="pfBpPreviewImg" src="" alt="معاينة المخطط" class="h-20 w-32 object-cover rounded-xl border border-goldMid/40">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-end">
+                        <button type="submit" class="px-6 py-2.5 rounded-xl gold-metallic-btn font-heading font-extrabold text-xs sm:text-sm">
+                            حفظ القطعة / Save Plot
+                        </button>
+                    </div>
+                </form>
+
+                <div class="rounded-3xl bg-[#073B23]/90 border border-goldMid/50 p-4 sm:p-5 space-y-3">
+                    <h3 class="font-heading font-black text-base text-goldLight">الأراضي المسجلة (<span id="admPlotsCountBadge">0</span>)</h3>
+                    <div id="admPlotsList" class="space-y-2.5"></div>
+                </div>
+            </div>
+
+            <!-- ---------------- TAB 3: TEXTS, PROJECTS COUNT & KPI OVERRIDES ---------------- -->
+            <div id="admSec-texts" class="adm-pane hidden space-y-4">
+                <form onsubmit="saveBrandForm(event)" class="rounded-3xl bg-[#073B23]/90 border border-goldMid/50 p-4 sm:p-6 space-y-4 shadow-xl">
+                    <h3 class="font-heading font-black text-base sm:text-lg text-goldLight border-b border-goldMid/25 pb-3">بيانات الشركة وعدادات المشاريع والزوار (عربي / English)</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">اسم الشركة (عربي)</label>
+                            <input type="text" id="bfCompanyAr" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">Company Name (English)</label>
+                            <input type="text" id="bfCompanyEn" dir="ltr" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">رقم الجوال والواتساب</label>
+                            <input type="text" id="bfPhone" dir="ltr" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">WhatsApp International</label>
+                            <input type="text" id="bfWhatsapp" dir="ltr" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">الموقع (عربي)</label>
+                            <input type="text" id="bfLocation" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">Location (English)</label>
+                            <input type="text" id="bfLocationEn" dir="ltr" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">رخصة الإعلان / FAL License</label>
+                            <input type="text" id="bfLicense" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">نطاق المساحات (عربي)</label>
+                            <input type="text" id="bfAreas" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">Area Range (English)</label>
+                            <input type="text" id="bfAreasEn" dir="ltr" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">الأسعار تبدأ من (عربي)</label>
+                            <input type="text" id="bfStartPrice" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1">Starting Price (English)</label>
+                            <input type="text" id="bfStartPriceEn" dir="ltr" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        </div>
+
+                        <div class="rounded-2xl bg-[#042818] p-3 border border-goldMid/50">
+                            <label class="block text-xs font-extrabold text-goldLight mb-1">عدد المشاريع / Projects Count</label>
+                            <input type="number" id="bfProjectsCount" min="0" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3 py-1.5 text-sm font-black">
+                        </div>
+                        <div class="rounded-2xl bg-[#042818] p-3 border border-goldMid/50">
+                            <label class="block text-xs font-extrabold text-goldLight mb-1">تعديل إجمالي الوحدات (0 = تلقائي)</label>
+                            <input type="number" id="bfTotalUnitsOverride" min="0" placeholder="0 للتلقائي" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3 py-1.5 text-sm font-black">
+                        </div>
+                        <div class="rounded-2xl bg-[#042818] p-3 border border-goldMid/50">
+                            <div class="flex items-center justify-between mb-1">
+                                <label class="text-xs font-extrabold text-goldLight">زوار آخر 24 ساعة / Visitors 24h</label>
+                                <button type="button" onclick="resetVisitors24hCounter()" class="text-[10px] text-red-300 underline font-bold">تصفير</button>
+                            </div>
+                            <input type="number" id="bfVisitorsCount" min="0" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3 py-1.5 text-sm font-black">
+                        </div>
+                    </div>
+
+                    <div class="flex justify-end pt-2">
+                        <button type="submit" class="px-6 py-2.5 rounded-xl gold-metallic-btn font-heading font-extrabold text-xs sm:text-sm">
+                            حفظ البيانات والإحصائيات / Save Metrics & Info
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- ---------------- TAB 4: BOOKINGS, INSPECTIONS & SERVICES ---------------- -->
+            <div id="admSec-services" class="adm-pane hidden space-y-4">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                    <div class="rounded-3xl bg-[#073B23]/90 border border-goldMid/50 p-4 sm:p-5 space-y-3 shadow-xl">
+                        <div class="flex items-center justify-between border-b border-goldMid/25 pb-2.5">
+                            <h3 class="font-heading font-black text-base text-goldLight flex items-center gap-2">
+                                <i class="fa-solid fa-file-signature"></i>
+                                <span>طلبات الحجز / Bookings (<span id="admBookingsCount">0</span>)</span>
+                            </h3>
+                            <button onclick="clearBookingsLog()" class="text-xs font-bold text-red-300 underline">مسح الكل</button>
+                        </div>
+                        <div id="admBookingsList" class="space-y-2 max-h-72 overflow-y-auto"></div>
+                    </div>
+
+                    <div class="rounded-3xl bg-[#073B23]/90 border border-goldMid/50 p-4 sm:p-5 space-y-3 shadow-xl">
+                        <div class="flex items-center justify-between border-b border-goldMid/25 pb-2.5">
+                            <h3 class="font-heading font-black text-base text-goldLight flex items-center gap-2">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                <span>طلبات المعاينة / Inspections (<span id="admInspectionsCount">0</span>)</span>
+                            </h3>
+                            <button onclick="clearInspectionsLog()" class="text-xs font-bold text-red-300 underline">مسح الكل</button>
+                        </div>
+                        <div id="admInspectionsList" class="space-y-2 max-h-72 overflow-y-auto"></div>
+                    </div>
+                </div>
+
+                <form onsubmit="addServiceItem(event)" class="rounded-3xl bg-[#073B23]/90 border border-goldMid/50 p-4 sm:p-6 space-y-3 shadow-xl">
+                    <h3 class="font-heading font-black text-base sm:text-lg text-goldLight">إدارة الخدمات العقارية / Real Estate Services</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+                        <input type="text" id="svTitle" required placeholder="اسم الخدمة (عربي)" class="rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                        <input type="text" id="svTitleEn" dir="ltr" placeholder="Service Name (EN)" class="rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold text-start">
+                        <select id="svIcon" class="rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2 text-xs sm:text-sm font-bold">
+                            <option value="fa-house-chimney">منزل / Buying & Selling</option>
+                            <option value="fa-bullhorn">تسويق / Marketing</option>
+                            <option value="fa-building-user">إدارة أملاك / Management</option>
+                            <option value="fa-arrow-trend-up">تقييم / Valuation</option>
+                            <option value="fa-handshake">استشارات / Consulting</option>
+                            <option value="fa-compass-drafting">تطوير مخططات / Masterplan</option>
+                        </select>
+                        <button type="submit" class="rounded-xl gold-metallic-btn font-heading font-extrabold text-xs sm:text-sm py-2">إضافة / Add</button>
+                    </div>
+                    <div id="admServicesList" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2"></div>
+                </form>
+
+                <div class="rounded-3xl bg-[#073B23]/90 border border-goldMid/50 p-4 sm:p-6 space-y-3 shadow-xl">
+                    <h3 class="font-heading font-black text-base text-goldLight">نسخة احتياطية للبيانات / JSON Backup</h3>
+                    <div class="flex flex-wrap gap-2.5">
+                        <button onclick="exportJsonBackup()" class="px-4 py-2 rounded-xl gold-metallic-btn font-heading font-extrabold text-xs flex items-center gap-1.5">
+                            <i class="fa-solid fa-download"></i>
+                            <span>تصدير JSON / Export</span>
+                        </button>
+                        <label class="cursor-pointer px-4 py-2 rounded-xl emerald-gradient-btn text-white font-heading font-extrabold text-xs flex items-center gap-1.5">
+                            <i class="fa-solid fa-file-import"></i>
+                            <span>استيراد JSON / Import</span>
+                            <input type="file" accept=".json,application/json" onchange="importJsonBackup(event)" class="hidden">
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ---------------- TAB 5: THEMES & DISPLAY APPEARANCE ---------------- -->
+            <div id="admSec-design" class="adm-pane hidden">
+                <div class="rounded-3xl bg-[#073B23]/90 border border-goldMid/50 p-4 sm:p-6 space-y-5 shadow-xl">
+                    <h3 class="font-heading font-black text-base sm:text-lg text-goldLight">المظهر والألوان وإعدادات العرض</h3>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <button onclick="applyTheme('emerald-gold')" id="themeCard-emerald-gold" class="p-4 rounded-2xl border-2 text-start transition space-y-1.5">
+                            <div class="flex gap-1.5">
+                                <span class="w-5 h-5 rounded-full bg-[#084C2E]"></span>
+                                <span class="w-5 h-5 rounded-full bg-[#D4AF37]"></span>
+                                <span class="w-5 h-5 rounded-full bg-[#042818]"></span>
+                            </div>
+                            <p class="font-heading font-black text-sm text-white">زمردي وذهبي داكن</p>
+                            <p class="text-[11px] text-goldLight">Emerald Gold Dark</p>
+                        </button>
+
+                        <button onclick="applyTheme('arch-light')" id="themeCard-arch-light" class="p-4 rounded-2xl border-2 text-start transition space-y-1.5">
+                            <div class="flex gap-1.5">
+                                <span class="w-5 h-5 rounded-full bg-[#F4F1EA]"></span>
+                                <span class="w-5 h-5 rounded-full bg-[#084C2E]"></span>
+                                <span class="w-5 h-5 rounded-full bg-[#B8924A]"></span>
+                            </div>
+                            <p class="font-heading font-black text-sm text-white">معماري فاتح فاخر</p>
+                            <p class="text-[11px] text-goldLight">Architectural Light Luxury</p>
+                        </button>
+
+                        <button onclick="applyTheme('royal-sand')" id="themeCard-royal-sand" class="p-4 rounded-2xl border-2 text-start transition space-y-1.5">
+                            <div class="flex gap-1.5">
+                                <span class="w-5 h-5 rounded-full bg-[#0B4D30]"></span>
+                                <span class="w-5 h-5 rounded-full bg-[#C49A45]"></span>
+                                <span class="w-5 h-5 rounded-full bg-[#FFFDF7]"></span>
+                            </div>
+                            <p class="font-heading font-black text-sm text-white">رملي ملكي</p>
+                            <p class="text-[11px] text-goldLight">Royal Sand</p>
+                        </button>
+
+                        <button onclick="applyTheme('obsidian-gold')" id="themeCard-obsidian-gold" class="p-4 rounded-2xl border-2 text-start transition space-y-1.5">
+                            <div class="flex gap-1.5">
+                                <span class="w-5 h-5 rounded-full bg-[#071A12]"></span>
+                                <span class="w-5 h-5 rounded-full bg-[#F3D78E]"></span>
+                                <span class="w-5 h-5 rounded-full bg-[#155237]"></span>
+                            </div>
+                            <p class="font-heading font-black text-sm text-white">فحمي وذهبي ملكي</p>
+                            <p class="text-[11px] text-goldLight">Obsidian Royal Gold</p>
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-3 border-t border-goldMid/25">
+                        <div>
+                            <label class="block text-xs font-bold text-goldLight mb-1.5">وضع العرض الافتراضي / Default View Mode</label>
+                            <select id="defaultViewSelect" onchange="setViewMode(this.value)" class="w-full rounded-xl bg-[#FBF9F2] text-[#0A2217] px-3.5 py-2.5 text-xs sm:text-sm font-bold">
+                                <option value="cards">بطاقات / Cards</option>
+                                <option value="table">جدول / Comparison Table</option>
+                                <option value="map">مخطط تفاعلي / Interactive Plot Map</option>
+                            </select>
+                        </div>
+                        <div class="flex items-end">
+                            <button onclick="resetAllToDefault()" class="w-full py-2.5 px-4 rounded-xl bg-red-900/70 hover:bg-red-800 text-white border border-red-400/40 font-heading font-extrabold text-xs sm:text-sm">
+                                استعادة جميع الإعدادات الافتراضية / Reset Defaults
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Toast Notification Banner -->
+    <div id="toastBanner" class="fixed top-20 left-1/2 -translate-x-1/2 z-[60] hidden items-center gap-2 px-4 py-2.5 rounded-2xl gold-metallic-btn font-heading font-extrabold text-xs sm:text-sm shadow-2xl">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastBannerText">تم الحفظ</span>
+    </div>
+
+    <!-- ==================== BILINGUAL APPLICATION & ANALYTICS SCRIPT ==================== -->
+    <script>
+        const STORAGE_KEY = 'aleem_realestate_kpi_v5';
+        const VISITORS_24H_KEY = 'aleem_visitors_24h_log_v1';
+
+        const I18N = {
+            ar: {
+                langSwitchLabel: 'EN',
+                switchLangFull: 'Switch to English',
+                adminBtn: 'لوحة التحكم',
+                navHome: 'الرئيسية',
+                navProjects: 'المشاريع والأراضي',
+                navServices: 'خدماتنا العقارية',
+                navManage: 'لوحة التحكم والإحصائيات',
+                directWaLabel: 'واتساب مباشر',
+                directCallLabel: 'اتصال',
+                heroPillSub: 'اتصال مباشر • واتساب برسالة جاهزة',
+                requestInspectionBtn: 'طلب معاينة',
+                statLocation: 'الموقع',
+                statLicense: 'رخصة الإعلان',
+                statAreas: 'المساحات',
+                statStartPrice: 'الأسعار تبدأ من',
+                snapMatchedCount: 'القطع المطابقة',
+                snapAvailCount: 'متاحة حالياً',
+                snapAvgMeter: 'متوسط سعر المتر',
+                snapTotalVolume: 'إجمالي المعروض',
+                resetFiltersBtn: 'إعادة ضبط',
+                searchPlaceholder: 'ابحث برقم القطعة أو الموقع أو الواجهة...',
+                modeCards: 'بطاقات',
+                modeTable: 'جدول',
+                modeMap: 'مخطط تفاعلي',
+                filterUsageAll: 'نوع الإستخدام: الكل',
+                filterUsageRes: 'نوع الإستخدام: سكني',
+                filterUsageCom: 'نوع الإستخدام: تجاري',
+                filterUsageInv: 'نوع الإستخدام: استثماري',
+                filterStatusAll: 'الحالة: الكل',
+                filterStatusAvail: 'الحالة: متاح',
+                filterStatusRes: 'الحالة: محجوز',
+                filterStatusSold: 'الحالة: مباع',
+                filterSortPriceAsc: 'الترتيب حسب: السعر',
+                filterSortPriceDesc: 'الترتيب: السعر الأعلى',
+                filterSortAreaDesc: 'الترتيب: المساحة الأكبر',
+                filterSortNumAsc: 'الترتيب: رقم القطعة',
+                noPlotsFound: 'لا توجد قطع مطابقة للفلاتر المحددة.',
+                statusAvailable: 'متاح',
+                statusReserved: 'محجوز',
+                statusSold: 'مباع',
+                showBlueprintBtn: 'عرض المخطط',
+                areaLabel: 'المساحة',
+                meterPriceLabel: 'سعر المتر',
+                totalLabel: 'الإجمالي',
+                currencyUnit: 'ريال',
+                areaUnit: 'م²',
+                facingLabel: 'الواجهة',
+                streetWidthLabel: 'عرض الشارع',
+                plotDetailsBtn: 'تفاصيل القطعة',
+                bookWaNowBtn: 'احجز الآن عبر واتساب',
+                bookWaShortBtn: 'واتساب',
+                thPlot: 'القطعة',
+                thArea: 'المساحة',
+                thUsage: 'الاستخدام',
+                thTotal: 'الإجمالي',
+                thStatus: 'الحالة',
+                thAction: 'إجراء',
+                detailsShortBtn: 'التفاصيل',
+                mapHintText: 'اضغط على أي قطعة في المخطط لفتح التفاصيل والكروكي',
+                mapLegendAvail: 'متاح',
+                mapLegendRes: 'محجوز',
+                mapLegendSold: 'مباع',
+                mapMainRoad: 'شارع المخطط الرئيسي',
+                krokiTitle: 'مخطط / كروكي القطعة',
+                labelArea: 'المساحة',
+                labelMeterPrice: 'سعر المتر',
+                labelTotal: 'الإجمالي',
+                calcTitle: 'حاسبة التكلفة وضريبة التصرفات العقارية (5%)',
+                calcBaseLabel: 'قيمة الأرض الأساسية:',
+                calcTaxLabel: 'ضريبة التصرفات العقارية (5%):',
+                calcGrandLabel: 'الإجمالي التقديري شامل الضريبة:',
+                copiedToast: 'تم نسخ ملخص القطعة بنجاح',
+                resNamePlaceholder: 'الاسم الكريم *',
+                resPhonePlaceholder: 'رقم الجوال *',
+                confirmBookingBtn: 'تأكيد طلب الحجز',
+                bookingSuccessToast: 'تم تسجيل طلب الحجز بنجاح!',
+                inspModalTitle: 'طلب معاينة عقارية',
+                inspModalSub: 'حدد الموعد المناسب لزيارة الموقع مع مستشارنا العقاري',
+                inspNameLabel: 'الاسم الكامل *',
+                inspPhoneLabel: 'رقم الجوال *',
+                inspPlotLabel: 'القطعة أو المشروع المطلوب',
+                inspDateLabel: 'تاريخ المعاينة *',
+                inspTimeLabel: 'الفترة المفضلة',
+                inspNotesLabel: 'ملاحظات إضافية (اختياري)',
+                inspSubmitBtn: 'إرسال طلب المعاينة',
+                inspSuccessToast: 'تم إرسال طلب المعاينة بنجاح!',
+                servicesHeading: 'خدماتنا العقارية المتكاملة',
+                requestServiceWa: 'اطلب الخدمة عبر واتساب',
+                bottomInspection: 'معاينة',
+                bottomContact: 'اتصل بنا',
+                bottomServices: 'الخدمات',
+                bottomProjects: 'المشاريع',
+                bottomHome: 'الرئيسية',
+                adminPanelTitle: 'لوحة تحكم شركة عليم العقارية',
+                adminPanelSub: 'إحصائيات الأداء المباشرة وإدارة الإعلانات والمشاريع والطلبات',
+                adminResetBtn: 'استعادة الافتراضي',
+                adminSaveCloseBtn: 'حفظ والعودة',
+                kpiProjects: 'عدد المشاريع',
+                kpiTotalUnits: 'إجمالي الوحدات',
+                kpiAvailable: 'المتاحة',
+                kpiBookings: 'طلبات الحجز',
+                kpiInspections: 'طلبات المعاينة',
+                kpiVisitors24h: 'عدد الزوار آخر 24 ساعة',
+                kpiEditShort: 'تعديل',
+                kpiReadyTag: 'جاهزة للبيع',
+                kpiViewTag: 'عرض',
+                tabAds: '1. الإعلانات والصور',
+                tabPlots: '2. الأراضي والمخططات',
+                tabTexts: '3. النصوص والمشاريع والإحصائيات',
+                tabServices: '4. الطلبات والخدمات',
+                tabDesign: '5. المظهر والألوان'
+            },
+            en: {
+                langSwitchLabel: 'عربي',
+                switchLangFull: 'التبديل إلى العربية',
+                adminBtn: 'Control Panel',
+                navHome: 'Home',
+                navProjects: 'Projects & Plots',
+                navServices: 'Real Estate Services',
+                navManage: 'Control Panel & Analytics',
+                directWaLabel: 'Direct WhatsApp',
+                directCallLabel: 'Call',
+                heroPillSub: 'Direct Call • Instant WhatsApp Message',
+                requestInspectionBtn: 'Request Inspection',
+                statLocation: 'Location',
+                statLicense: 'FAL License',
+                statAreas: 'Area Range',
+                statStartPrice: 'Starting From',
+                snapMatchedCount: 'Matched Plots',
+                snapAvailCount: 'Available Now',
+                snapAvgMeter: 'Avg. Price / m²',
+                snapTotalVolume: 'Total Listed',
+                resetFiltersBtn: 'Reset',
+                searchPlaceholder: 'Search by plot number, location, or direction...',
+                modeCards: 'Cards',
+                modeTable: 'Table',
+                modeMap: 'Interactive Map',
+                filterUsageAll: 'Usage: All',
+                filterUsageRes: 'Usage: Residential',
+                filterUsageCom: 'Usage: Commercial',
+                filterUsageInv: 'Usage: Investment',
+                filterStatusAll: 'Status: All',
+                filterStatusAvail: 'Status: Available',
+                filterStatusRes: 'Status: Reserved',
+                filterStatusSold: 'Status: Sold',
+                filterSortPriceAsc: 'Sort by: Price (Low-High)',
+                filterSortPriceDesc: 'Sort by: Price (High-Low)',
+                filterSortAreaDesc: 'Sort by: Largest Area',
+                filterSortNumAsc: 'Sort by: Plot Number',
+                noPlotsFound: 'No land plots match the selected filters.',
+                statusAvailable: 'Available',
+                statusReserved: 'Reserved',
+                statusSold: 'Sold',
+                showBlueprintBtn: 'View Blueprint',
+                areaLabel: 'Area',
+                meterPriceLabel: 'Price / m²',
+                totalLabel: 'Total',
+                currencyUnit: 'SAR',
+                areaUnit: 'm²',
+                facingLabel: 'Direction',
+                streetWidthLabel: 'Street Width',
+                plotDetailsBtn: 'Plot Details',
+                bookWaNowBtn: 'Book via WhatsApp',
+                bookWaShortBtn: 'WhatsApp',
+                thPlot: 'Plot',
+                thArea: 'Area',
+                thUsage: 'Usage',
+                thTotal: 'Total Price',
+                thStatus: 'Status',
+                thAction: 'Action',
+                detailsShortBtn: 'Details',
+                mapHintText: 'Click any plot on the masterplan to inspect details & blueprint',
+                mapLegendAvail: 'Available',
+                mapLegendRes: 'Reserved',
+                mapLegendSold: 'Sold',
+                mapMainRoad: 'Main Masterplan Boulevard',
+                krokiTitle: 'Plot Masterplan / Blueprint',
+                labelArea: 'Area',
+                labelMeterPrice: 'Price / m²',
+                labelTotal: 'Total Price',
